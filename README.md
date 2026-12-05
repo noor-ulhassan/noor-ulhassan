@@ -57,7 +57,6 @@ I have built and shipped software that real businesses run on every day, from of
     <img width="49%" src="https://github-readme-stats.vercel.app/api?username=noor-ulhassan&show_icons=true&include_all_commits=true&hide=stars&hide_rank=true&show=prs_merged&card_width=495&border_radius=6&custom_title=GitHub%20Stats&bg_color=00000000&border_color=D0D7DE&title_color=2F81F7&icon_color=2F81F7&disable_animations=true&text_color=1F2328" alt="GitHub stats" />
   </picture>
 </p>
-
 ## Right now
 
 - Going deeper into distributed systems: queues, workers and event-driven design
