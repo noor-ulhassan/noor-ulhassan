@@ -20,8 +20,6 @@ I'm a software engineer who enjoys building Reliable, Scalable and Production re
 
 I have built and shipped software that real businesses run on every day, from offline-first desktop apps to cloud-hosted web platforms. These days I'm going deeper into system design and event-driven architecture, and contributing to open source.
 
-I'm a final-year BS Software Engineering student at the University of Sargodha.
-
 ## What I work on
 
 - **Backend engineering:** REST APIs, authentication and role-based access, layered and clean architecture, background workers
@@ -64,4 +62,4 @@ I'm a final-year BS Software Engineering student at the University of Sargodha.
 
 - Going deeper into distributed systems: queues, workers and event-driven design
 - Contributing fixes to an open-source learning platform
-- Open to software engineering roles and internships, especially backend and full-stack
+
