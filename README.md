@@ -14,6 +14,8 @@
   <a href="mailto:noorulhassan01.dev@gmail.com"><img src="https://img.shields.io/badge/Email-noorulhassan01.dev%40gmail.com-D14836?style=flat-square" alt="Email" /></a>
 </p>
 
+[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Fnoor-ulhassan&style=plastic)](https://rankistan.dev/#noor-ulhassan)
+
 ## About me
 
 I'm a software engineer who enjoys building Reliable, Scalable and Production ready systems: how data is modeled, how services talk to each other, and how a system holds up when traffic spikes or a dependency goes down.
@@ -46,7 +48,6 @@ I have built and shipped software that real businesses run on every day, from of
 <p align="center"><sub>Also: LangChain, vector search, Socket.io, JWT and OAuth 2.0, Jest</sub></p>
 
 ## GitHub activity
-[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Fnoor-ulhassan&style=plastic)](https://rankistan.dev/#noor-ulhassan)
 
 <p align="center">
   <picture>
